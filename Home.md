@@ -1,8 +1,8 @@
 Welcome to the CS5590_Project wiki!
 
-Grocery List Scanner:
+# Project: Grocery List Scanner
 # Introduction:
-### Grocery List Scanner is an Android application used to scan the grocery items by using their barcodes and make a Grocery List for you to shopping.
+### Grocery List Scanner is an Android application used to scan the grocery items by using their barcodes and make a Grocery List for you to help shopping
 
 # Technologies used:
 ### ANdroid, SQlite, 
