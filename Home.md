@@ -54,7 +54,24 @@ Used SQLite Database to save the Grocery List. Created a database instance, Crea
 
 ### Grocery List after Scanning
 ![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/List.PNG)
- 
+
+## Outputs
+
+## **Generator Output**
+
+![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/GenerateQR2.PNG)
+
+## **Scanner Outputs**
+
+![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/Screenshot-1.jpeg)
+
+![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/Screenshot-2.jpeg)
+
+![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/Screenshot-3.jpeg)
+
+![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/Screenshot-4.jpeg)
+
+
 ## References:
 
 http://www.kmvportal.co.in/Course/MAD/Android%20Book.pdf
