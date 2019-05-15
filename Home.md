@@ -1,7 +1,8 @@
 
 # Project: Grocery List Scanner
 # Objective:
-### Grocery List Scanner is an Android application used to scan the grocery items by using their barcodes and make a Grocery List for you to help shopping
+
+Grocery List Scanner is an Android application used to scan the grocery items by using their barcodes and make a Grocery List for you to help shopping
 
 # Technologies used:
 ### ANdroid, SQlite
