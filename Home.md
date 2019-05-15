@@ -52,10 +52,9 @@ Used SQLite Database to save the Grocery List. Created a database instance, Crea
 ### Used ListView to show the Grocery List
 ![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/GroceryListXML.PNG)
 
-### Grocery List after Scanning
-![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/List.PNG)
-
 ## Outputs
+
+![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/initial.PNG)
 
 ## **Generator Output**
 
@@ -71,6 +70,9 @@ Used SQLite Database to save the Grocery List. Created a database instance, Crea
 
 ![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/Screenshot-4.jpeg)
 
+### Grocery List after Scanning
+
+![](https://github.com/shruthipinnamwar/CS5590_Project/blob/master/Documentation/List.PNG)
 
 ## References:
 
