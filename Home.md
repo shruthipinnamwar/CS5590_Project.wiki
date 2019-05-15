@@ -6,7 +6,7 @@ Welcome to the CS5590_Project wiki!
 
 # Technologies used:
 ### ANdroid, SQlite, 
-### APis: ZXIng
+### APis: ZXING
 # Source Code :
 ### [https://github.com/shruthipinnamwar/CS5590_Project](https://github.com/shruthipinnamwar/CS5590_Project)
 
